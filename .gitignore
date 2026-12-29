@@ -1,0 +1,8 @@
+cluster_token.txt
+*.zip
+*.log
+*log*.txt
+running.txt
+stop.request
+Room439Transfer/
+.env
